@@ -1,4 +1,4 @@
-30 papers in PubMed.
+36 papers in PubMed.
 
 
 ### 2026 {.pub-year}
@@ -24,7 +24,7 @@
 
 - Chadalawada S, Rathinam SR, Lalitha P, Kannan NB, **Devarajan B**. [Detection of microRNAs expression signatures in vitreous humor of intraocular tuberculosis](https://doi.org/10.1007/s11033-023-08819-1). *Molecular biology reports* 2023.
 - Gokulakrishnan K, Nikhil J, Viswanath B, Thirumoorthy C, Narasimhan S, **Devarajan B**, Joseph E, ..., Varambally S. [Comparison of gut microbiome profile in patients with schizophrenia and healthy controls - A plausible non-invasive biomarker?](https://doi.org/10.1016/j.jpsychires.2023.05.021). *Journal of psychiatric research* 2023.
-- Kumaran M, **Devarajan B**. [eyeVarP: A computational framework for the identification of pathogenic variants specific to eye disease](https://doi.org/10.1016/j.gim.2023.100862). *Genetics in medicine : official journal of the American College of Medical Genetics* 2023.
+- Kumaran M, **Devarajan B**. [eyeVarP: A computational framework for the identification of pathogenic variants specific to eye disease](https://doi.org/10.1016/j.gim.2023.100862). *Genetics in medicine : official journal of the American College of Medical Genetics* 2023.
 
 ### 2022 {.pub-year}
 
@@ -61,8 +61,34 @@
 - Jeganathan LP, Prakash L, Sivakumar N, Antony A, Alqarawi S, Prajna L, **Devarajan B**, Mohankumar V. [Draft Genome Sequence of an Invasive Multidrug-Resistant Strain, Pseudomonas aeruginosa BK1, Isolated from a Keratitis Patient](https://doi.org/10.1128/genomeA.00153-14). *Genome announcements* 2014.
 - Velusamy N, Prakash L, Sivakumar N, Antony A, Prajna L, Mohankumar V, **Devarajan B**. [Draft Genome Sequences of Staphylococcus aureus AMRF1 (ST22) and AMRF2 (ST672), Ocular Methicillin-Resistant Isolates](https://doi.org/10.1128/genomeA.00168-14). *Genome announcements* 2014.
 
+### 2013 {.pub-year}
+
+- Dreaden TM, **Devarajan B**, Barry BA, Schmidt-Krey I. [Structure-function insights of membrane and soluble proteins revealed by electron crystallography](https://doi.org/10.1007/978-1-62703-176-9_27). *Methods in molecular biology (Clifton, N.J.)* 2013.
+
+### 2011 {.pub-year}
+
+- Mishra A, **Devarajan B**, Reardon ME, Dwivedi P, Krishnan V, Cisar JO, Das A, ..., Ton-That H. [Two autonomous structural modules in the fimbrial shaft adhesin FimA mediate Actinomyces interactions with streptococci and host cells during oral biofilm development](https://doi.org/10.1111/j.1365-2958.2011.07745.x). *Molecular microbiology* 2011.
+
+### 2007 {.pub-year}
+
+- **Bharanidharan D**, Thiyagarajan S, Gautham N. [Hexammineruthenium(III) ion interactions with Z-DNA](https://doi.org/10.1107/S1744309107047781). *Acta crystallographica. Section F, Structural biology and crystallization communications* 2007.
+
+### 2006 {.pub-year}
+
+- **Bharanidharan D**, Gautham N. [Principal component analysis of DNA oligonucleotide structural data](https://doi.org/10.1016/j.bbrc.2005.12.127). *Biochemical and biophysical research communications* 2006.
+
+### 2005 {.pub-year}
+
+- **Bharanidharan D**, Gautham N. [Amino acid variation in cellular processes in 108 bacterial proteomes](https://doi.org/10.1007/s00203-005-0034-z). *Archives of microbiology* 2005.
+
+### 2004 {.pub-year}
+
+- **Bharanidharan D**, Bhargavi GR, Uthanumallian K, Gautham N. [Correlations between nucleotide frequencies and amino acid composition in 115 bacterial species](https://doi.org/10.1016/j.bbrc.2004.01.129). *Biochemical and biophysical research communications* 2004.
+
 ### Other publications {.pub-year}
 
-<!-- Papers that PubMed misses (book chapters, non-indexed journals). One Markdown list line each, e.g.
-- Devarajan B, et al. Title. *Journal* 2010;1:1-10. -->
+<!-- Papers that PubMed misses. One Markdown list line each. Copied from the old Wix
+     publications page, which gave only first author, journal and year for these: add titles. -->
+- Kandasamy K, et al. *bioRxiv* 2021 (preprint).
+- Subramanian U, Devarajan B. *Gene Reports* 2022.
 
