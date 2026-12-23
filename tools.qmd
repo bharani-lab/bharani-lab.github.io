@@ -1,0 +1,15 @@
+---
+title: "Tools and code"
+---
+
+Our code is on [GitHub](https://github.com/bharani-lab).
+
+### eyeVarP
+A computational framework for identifying pathogenic variants specific to eye disease. Kumaran M, Devarajan B. *Genetics in Medicine* 2023. [doi:10.1016/j.gim.2023.100862](https://doi.org/10.1016/j.gim.2023.100862)
+
+<!-- Add the repository link when public: [Code](https://github.com/bharani-lab/REPO) -->
+
+### Small RNA-seq pipeline
+Adapter trimming, read collapsing, miRNA mapping with bowtie, 3′ isomiR rescue and counting, in a single script.
+
+<!-- Add the repository link when public. -->

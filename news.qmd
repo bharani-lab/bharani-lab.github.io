@@ -1,0 +1,8 @@
+---
+title: "Talks and news"
+---
+
+- **2027:** ARVO India 2027 at Aravind Medical Research Foundation, Madurai. <!-- add dates and link -->
+- **2026:** Five papers published, on corneal miRNAs in *Fusarium* and *Pseudomonas* keratitis, the microbiome in fungal keratitis, *Nocardia veterana* genomes, and trabecular meshwork miRNAs in glaucoma.
+
+<!-- Add one line per talk, poster, award or new grant, newest first. -->

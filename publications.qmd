@@ -1,0 +1,7 @@
+---
+title: "Publications"
+---
+
+This list updates itself each month from PubMed. For citation counts see [Google Scholar](https://scholar.google.com/citations?user=rDV3X40AAAAJ&hl=en).
+
+{{< include _publications.md >}}

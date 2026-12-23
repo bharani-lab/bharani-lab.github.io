@@ -1,0 +1,47 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Bharani Lab"
+  description: "miRNA, microbiome and genomics of eye infection and eye disease, from sample to analysis. Aravind Medical Research Foundation, Madurai."
+  site-url: "https://bharani-lab.github.io"
+  open-graph: true
+  navbar:
+    logo: images/logo.png
+    left:
+      - href: index.qmd
+        text: Home
+      - href: research.qmd
+        text: Research
+      - href: publications.qmd
+        text: Publications
+      - href: tools.qmd
+        text: Tools and code
+      - href: people.qmd
+        text: People
+      - href: gallery.qmd
+        text: Gallery
+      - href: join.qmd
+        text: Join us
+      - href: news.qmd
+        text: Talks and news
+    right:
+      - icon: github
+        href: https://github.com/bharani-lab
+        aria-label: GitHub
+      - icon: linkedin
+        href: https://www.linkedin.com/in/bharanid/
+        aria-label: LinkedIn
+  page-footer:
+    left: |
+      Dr. Bharanidharan Devarajan · Aravind Medical Research Foundation,
+      1 Anna Nagar, Madurai 625 020, Tamil Nadu, India · bharani@aravind.org
+    right: "© 2026 Bharani Lab"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false
+    lightbox: true

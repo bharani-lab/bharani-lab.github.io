@@ -1,0 +1,59 @@
+---
+title: "People"
+---
+
+<!-- Roles are copied from the old Wix team page. Its headings and bios disagree for
+     Swathi and Aslam (heading Senior Research Fellow, bio Junior Research Fellow), so confirm them.
+     Shreya and Praveenkumar had placeholder photos: add images/shreya.jpg and
+     images/praveenkumar.jpg and uncomment their image lines. Use photos only with consent. -->
+
+## Principal Investigator
+
+::: {.grid}
+::: {.g-col-12 .g-col-md-2}
+![](images/bharani.jpg){width=140px fig-alt="Dr. Bharanidharan Devarajan"}
+:::
+::: {.g-col-12 .g-col-md-10}
+**Dr. Bharanidharan Devarajan**, M.Sc., Ph.D.
+
+B.Sc. in Biochemistry (1998) and M.Sc. in Medical Biochemistry (2000), Dr. ALM PG Institute of Basic Medical Sciences, University of Madras. Ph.D. (2007) in computational biology and X-ray crystallography, Centre for Crystallography and Biophysics, University of Madras. Postdoctoral research on the structural biology of bacterial surface proteins at the University of Alabama at Birmingham (2008–2010), and on membrane protein structure by electron crystallography at Georgia Institute of Technology (2010–2012). Scientist at Aravind Medical Research Foundation since 2012, and a recognised Ph.D. guide.
+:::
+:::
+
+## Current members
+
+::: {.grid}
+::: {.g-col-12 .g-col-md-6}
+**Swathi CH**, Senior Research Fellow <!-- confirm role -->
+
+M.Sc. in Biotechnology, T.M. Bhagalpur University, Bihar. Finding biomarkers for ocular tuberculosis with next-generation sequencing.
+:::
+
+::: {.g-col-12 .g-col-md-6}
+![](images/aslam.jpg){width=110px fig-alt="A. Mohamed Hameed Aslam"}
+
+**A. Mohamed Hameed Aslam**, Senior Research Fellow <!-- confirm role -->
+
+M.Sc. in Computational Biology and B.Tech. in Information Technology, Pondicherry University. NGS data analysis, multi-omics, artificial intelligence and ocular cancers.
+:::
+
+::: {.g-col-12 .g-col-md-6}
+<!-- ![](images/shreya.jpg){width=110px} -->
+**Shreya Dinesh**, Senior Research Fellow and Ph.D. scholar, Madurai Kamaraj University
+
+M.Tech. in Biotechnology. The role of microRNAs in fungal keratitis.
+:::
+
+::: {.g-col-12 .g-col-md-6}
+<!-- ![](images/praveenkumar.jpg){width=110px} -->
+**R. Praveenkumar**, Junior Research Fellow and Ph.D. scholar, Madurai Kamaraj University
+
+M.Tech. in Biotechnology. The role of microRNAs in bacterial keratitis.
+:::
+:::
+
+## Former members
+
+- **Dr. K. Manojkumar**, Ph.D., SASTRA University; now Senior Project Associate, CCMB, Hyderabad
+- **Dr. K. Kathirvel**, Ph.D., SASTRA University; now Bioinformatician, NIMHANS, Bengaluru
+- **Dr. S. Umadevi**, postdoctoral fellow (NPDF)

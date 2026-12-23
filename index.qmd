@@ -1,0 +1,44 @@
+---
+title: ""
+page-layout: full
+---
+
+![](images/banner.png){fig-alt="Eye, gene network and DNA helix" width=100%}
+
+::: {.grid}
+::: {.g-col-12 .g-col-md-3}
+![](images/bharani.jpg){fig-alt="Dr. Bharanidharan Devarajan" width=180px}
+:::
+
+::: {.g-col-12 .g-col-md-9}
+# Bharani Lab
+### Fishing for variants, genes and miRNAs in eye diseases
+
+**Dr. Bharanidharan Devarajan**, M.Sc., Ph.D., Scientist, Department of Microbiology and Bioinformatics, [Aravind Medical Research Foundation](https://amrf.org.in/doctor/dr-d-bharanidharan/), Madurai.
+
+Our lab works at the bench and at the computer. We collect and process eye tissue, tears and pathogens, sequence them, and build the analysis pipelines and machine-learning tools that turn the data into answers about eye infection and eye disease.
+
+[Google Scholar](https://scholar.google.com/citations?user=rDV3X40AAAAJ&hl=en){.btn .btn-outline-primary .btn-sm}
+[PubMed](https://www.ncbi.nlm.nih.gov/myncbi/bharanidharan.devarajan.1/bibliography/public/){.btn .btn-outline-primary .btn-sm}
+[GitHub](https://github.com/bharani-lab){.btn .btn-outline-primary .btn-sm}
+[LinkedIn](https://www.linkedin.com/in/bharanid/){.btn .btn-outline-primary .btn-sm}
+<!-- Add when ready: [ORCID](https://orcid.org/0000-0000-0000-0000){.btn .btn-outline-primary .btn-sm} -->
+:::
+:::
+
+## Research interests
+
+1. **NGSomics and informatics:** methods and pipelines for analysing next-generation sequencing data.
+2. **Eye disease-specific variants:** machine learning to predict pathogenicity and prioritise variants.
+3. **miRNAs in ocular pathogenesis:** the role of miRNAs in keratitis and ocular tuberculosis, and how they interact with genes, proteins and microbes.
+4. **miRNAs for diagnosis and treatment:** miRNAs as diagnostic and prognostic markers in eye disease, and as targets for therapy.
+
+[More on our research →](research.qmd)
+
+## Latest papers
+
+{{< include _latest.md >}}
+
+[All publications →](publications.qmd)
+
+![](images/wordcloud.png){fig-alt="Word cloud of our research topics" width=80% fig-align="center"}

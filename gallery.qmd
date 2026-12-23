@@ -1,0 +1,23 @@
+---
+title: "Gallery"
+---
+
+Click a photo to enlarge it.
+
+::: {layout-ncol=2}
+![Dr. G. Venkataswamy Eye Research Institute, Aravind Medical Research Foundation, Madurai](images/gallery/photo-05.jpg){group="gallery"}
+
+![Our bioinformatics lab](images/gallery/photo-08.jpg){group="gallery"}
+
+![ARVO Annual Meeting 2015](images/gallery/photo-04.jpg){group="gallery"}
+
+![Workshop on Biomedical Informatics for Ophthalmologists, October Summit, 11–13 October 2013, organised by the Department of Bioinformatics, AMRF](images/gallery/photo-02.jpg){group="gallery"}
+
+![5th Annual Conference of the Society for Mitochondrial Research and Medicine – India, 6–7 November 2015, AMRF](images/gallery/photo-06.jpg){group="gallery"}
+
+![October Summit 2016: Approaches to understand modern biology through research, 7 October 2016](images/gallery/photo-07.jpg){group="gallery"}
+
+![Group photo at AMRF](images/gallery/photo-01.jpg){group="gallery"}
+
+![Group photo at AMRF](images/gallery/photo-03.jpg){group="gallery"}
+:::

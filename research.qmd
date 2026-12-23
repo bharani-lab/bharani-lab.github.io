@@ -1,0 +1,43 @@
+---
+title: "Research"
+---
+
+We study how microRNAs, genes, proteins and microbes interact in eye infection and eye disease, to find markers for diagnosis and prognosis. Most projects run from sample collection through sequencing to our own analysis.
+
+::: {.two-col}
+::: {}
+### At the bench
+
+- Corneal tissue, tear and vitreous miRNA profiling
+- Extracellular vesicle isolation and their miRNA cargo
+- CRISPR/Cas13a-based detection assays
+- qRT-PCR validation of miRNAs and their target genes
+- Culture and characterisation of ocular pathogens
+:::
+
+::: {}
+### At the computer
+
+- Small RNA-seq and other NGS pipelines
+- Variant calling and eye-disease variant prioritisation (eyeVarP)
+- Bacterial and fungal microbiome analysis
+- Whole-genome sequencing of ocular pathogens
+- Alternative splicing in retinoblastoma
+:::
+:::
+
+## Themes
+
+### miRNAs in eye infection
+Corneal miRNA changes in fungal (*Fusarium*, *Aspergillus*) and bacterial (*Pseudomonas aeruginosa*) keratitis, and miRNA signatures in aqueous and vitreous humour in intraocular tuberculosis.
+
+<!-- Add one figure per theme, e.g. ![](images/keratitis-mirna.png) -->
+
+### Microbiome and pathogen genomics
+How bacterial and fungal communities on the ocular surface change in fungal keratitis and affect treatment outcome, and the genomes, resistance and virulence genes of ocular *Pseudomonas*, *Staphylococcus* and *Nocardia* isolates.
+
+### Eye disease genetics
+Whole-exome and targeted sequencing in inherited eye disease, glaucoma and retinoblastoma, and eyeVarP, a computational framework for finding pathogenic variants specific to eye disease.
+
+### Stem cells and the trabecular meshwork
+miRNA regulation of corneal epithelial stem cells and of the trabecular meshwork in ageing and glaucoma, with collaborators at AMRF.
