@@ -1,0 +1,48 @@
+name: Update publications and publish site
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "30 2 1 * *"   # 1st of every month, 8:00 AM IST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Update publication list from PubMed
+        run: python scripts/update_publications.py
+      - name: Save the updated list
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add _publications.md _latest.md
+          git diff --cached --quiet || git commit -m "Update publications from PubMed"
+          git push
+      - uses: quarto-dev/quarto-actions/setup@v2
+      - name: Render the site
+        uses: quarto-dev/quarto-actions/render@v2
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - name: Publish to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
+        
